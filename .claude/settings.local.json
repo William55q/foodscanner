@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(conda run:*)",
+      "Bash(timeout 5 python start_ocr.py)",
+      "Bash(conda info:*)",
+      "Bash(timeout 8 python start_ocr.py)",
+      "Bash(curl -s http://localhost:8001/health)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :8001)",
+      "Bash(taskkill /PID 29732 /F)",
+      "Bash(cmd //c \"taskkill /PID 29732 /F\")",
+      "Bash(curl -s -X POST http://localhost:8001/api/v1/ocr/extract -F \"file=@c:/LLM/langchain/foodscanner/test.png\")",
+      "Bash(findstr :3000)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(cmd //c \"taskkill /PID 29288 /F\")",
+      "Bash(cmd //c \"taskkill /PID 23808 /F\")",
+      "Bash(findstr LISTENING)",
+      "Bash(cmd //c \"taskkill /PID 14144 /F\")"
+    ]
+  }
+}
