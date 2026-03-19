@@ -5,6 +5,10 @@ import enum
 
 Base = declarative_base()
 
+class IngredientType(enum.Enum):
+    ADDITIVE = "additive"
+    RAW_MATERIAL = "raw_material"
+
 class AdditiveCategory(enum.Enum):
     PRESERVATIVE = "preservative"
     ANTIOXIDANT = "antioxidant"
@@ -25,6 +29,20 @@ class RiskLevel(enum.Enum):
     MEDIUM = "medium"
     HIGH = "high"
     UNKNOWN = "unknown"
+
+class RawMaterialCategory(enum.Enum):
+    GRAIN = "grain"
+    VEGETABLE = "vegetable"
+    FRUIT = "fruit"
+    MEAT = "meat"
+    SEAFOOD = "seafood"
+    DAIRY = "dairy"
+    NUT = "nut"
+    BEAN = "bean"
+    SPICE = "spice"
+    OIL = "oil"
+    SWEETENER = "sweetener"
+    OTHER = "other"
 
 class FoodAdditive(Base):
     __tablename__ = "food_additives"
@@ -85,3 +103,47 @@ class AdditiveStandard(Base):
     notes = Column(Text, nullable=True)
     
     created_at = Column(DateTime(timezone=True), server_default=func.now())
+
+class RawMaterial(Base):
+    __tablename__ = "raw_materials"
+    
+    id = Column(Integer, primary_key=True, index=True)
+    name = Column(String(100), nullable=False, index=True)
+    name_en = Column(String(100), nullable=True)
+    aliases = Column(JSON, default=list)
+    category = Column(Enum(RawMaterialCategory), default=RawMaterialCategory.OTHER)
+    
+    description = Column(Text, nullable=True)
+    image_url = Column(String(500), nullable=True)
+    
+    calories = Column(Float, nullable=True)
+    protein = Column(Float, nullable=True)
+    fat = Column(Float, nullable=True)
+    carbohydrates = Column(Float, nullable=True)
+    sugar = Column(Float, nullable=True)
+    fiber = Column(Float, nullable=True)
+    sodium = Column(Float, nullable=True)
+    
+    vitamins = Column(JSON, default=dict)
+    minerals = Column(JSON, default=dict)
+    
+    health_benefits = Column(Text, nullable=True)
+    edible_value = Column(Text, nullable=True)
+    
+    allergy_warning = Column(Boolean, default=False)
+    allergy_info = Column(Text, nullable=True)
+    
+    created_at = Column(DateTime(timezone=True), server_default=func.now())
+    updated_at = Column(DateTime(timezone=True), onupdate=func.now())
+
+class UnrecognizedIngredient(Base):
+    __tablename__ = "unrecognized_ingredients"
+    
+    id = Column(Integer, primary_key=True, index=True)
+    name = Column(String(200), nullable=False, index=True)
+    occurrence_count = Column(Integer, default=1)
+    first_seen = Column(DateTime(timezone=True), server_default=func.now())
+    last_seen = Column(DateTime(timezone=True), server_default=func.now(), onupdate=func.now())
+    sample_context = Column(Text, nullable=True)
+    is_processed = Column(Boolean, default=False)
+    notes = Column(Text, nullable=True)
