@@ -1,0 +1,290 @@
+[
+  {
+    "name": "生活饮用水",
+    "occurrence_count": 2,
+    "first_seen": "2026-03-19T02:43:25.034579",
+    "last_seen": "2026-03-19T02:52:35.141608",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "食用盐",
+    "occurrence_count": 6,
+    "first_seen": "2026-03-19T02:43:25.051920",
+    "last_seen": "2026-03-19T17:27:09.795536",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "味精",
+    "occurrence_count": 2,
+    "first_seen": "2026-03-19T02:43:25.128157",
+    "last_seen": "2026-03-19T02:52:35.233052",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "香辛料",
+    "occurrence_count": 6,
+    "first_seen": "2026-03-19T02:43:25.177149",
+    "last_seen": "2026-03-19T17:27:09.843859",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "甜蜜素",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:43:25.211015",
+    "last_seen": "2026-03-19T02:43:25.211015",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "食用香精",
+    "occurrence_count": 5,
+    "first_seen": "2026-03-19T02:43:25.230578",
+    "last_seen": "2026-03-19T17:27:10.042167",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "食用猪油膏",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:43:25.249023",
+    "last_seen": "2026-03-19T02:43:25.250591",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "芝麻",
+    "occurrence_count": 5,
+    "first_seen": "2026-03-19T02:43:25.275483",
+    "last_seen": "2026-03-19T17:27:09.821147",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "单，双甘油脂肪酸酯",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:43:25.304998",
+    "last_seen": "2026-03-19T02:43:25.304998",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "栀子黄",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:43:25.328068",
+    "last_seen": "2026-03-19T02:43:25.328068",
+    "sample_context": "小麦粉, 植物油, 生活饮用水, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "饮用水",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:52:35.099698",
+    "last_seen": "2026-03-19T02:52:35.099698",
+    "sample_context": "小麦粉, 饮用水, 生活饮用水, 食用盐, 味精",
+    "is_processed": false
+  },
+  {
+    "name": "酵母抽提物",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:52:35.339669",
+    "last_seen": "2026-03-19T02:52:35.339669",
+    "sample_context": "小麦粉, 饮用水, 生活饮用水, 食用盐, 味精",
+    "is_processed": false
+  },
+  {
+    "name": "酿造酱油",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:52:35.375221",
+    "last_seen": "2026-03-19T02:52:35.375221",
+    "sample_context": "小麦粉, 饮用水, 生活饮用水, 食用盐, 味精",
+    "is_processed": false
+  },
+  {
+    "name": "食用香精香料",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:52:35.427685",
+    "last_seen": "2026-03-19T02:52:35.427685",
+    "sample_context": "小麦粉, 饮用水, 生活饮用水, 食用盐, 味精",
+    "is_processed": false
+  },
+  {
+    "name": "辣椒油树脂",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:52:35.449711",
+    "last_seen": "2026-03-19T02:52:35.449711",
+    "sample_context": "小麦粉, 饮用水, 生活饮用水, 食用盐, 味精",
+    "is_processed": false
+  },
+  {
+    "name": "环己基氨基磺酸钠",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:52:35.472037",
+    "last_seen": "2026-03-19T02:52:35.472037",
+    "sample_context": "小麦粉, 饮用水, 生活饮用水, 食用盐, 味精",
+    "is_processed": false
+  },
+  {
+    "name": "特丁基对苯二酚",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-19T02:52:35.491223",
+    "last_seen": "2026-03-19T02:52:35.491223",
+    "sample_context": "小麦粉, 饮用水, 生活饮用水, 食用盐, 味精",
+    "is_processed": false
+  },
+  {
+    "name": "乳酸",
+    "occurrence_count": 4,
+    "first_seen": "2026-03-19T02:55:17.212250",
+    "last_seen": "2026-03-19T17:27:09.893967",
+    "sample_context": "莴笋, 食用植物油, 辣椒, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "乙二胺四乙酸二钠",
+    "occurrence_count": 4,
+    "first_seen": "2026-03-19T02:55:17.270204",
+    "last_seen": "2026-03-19T17:27:09.956683",
+    "sample_context": "莴笋, 食用植物油, 辣椒, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "D-异抗坏血酸钠",
+    "occurrence_count": 4,
+    "first_seen": "2026-03-19T02:55:17.313361",
+    "last_seen": "2026-03-19T17:27:10.023634",
+    "sample_context": "莴笋, 食用植物油, 辣椒, 食用盐, 白砂糖",
+    "is_processed": false
+  },
+  {
+    "name": "可可液块",
+    "occurrence_count": 4,
+    "first_seen": "2026-03-19T14:59:55.591271",
+    "last_seen": "2026-03-31T17:16:11.816877",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "全脂乳粉",
+    "occurrence_count": 3,
+    "first_seen": "2026-03-19T14:59:55.605434",
+    "last_seen": "2026-03-19T17:01:13.231344",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "脱脂乳粉",
+    "occurrence_count": 3,
+    "first_seen": "2026-03-19T14:59:55.614920",
+    "last_seen": "2026-03-19T17:01:13.272780",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "聚甘油蓖麻醇酸酯",
+    "occurrence_count": 4,
+    "first_seen": "2026-03-19T14:59:55.633488",
+    "last_seen": "2026-03-31T17:16:11.932837",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "阿拉伯胶",
+    "occurrence_count": 4,
+    "first_seen": "2026-03-19T14:59:55.642764",
+    "last_seen": "2026-03-31T17:16:11.961646",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "紫胶",
+    "occurrence_count": 4,
+    "first_seen": "2026-03-19T14:59:55.655162",
+    "last_seen": "2026-03-31T17:16:11.995865",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "辛，癸酸甘油酯",
+    "occurrence_count": 3,
+    "first_seen": "2026-03-19T14:59:55.664638",
+    "last_seen": "2026-03-19T17:01:13.430675",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "食品用香料",
+    "occurrence_count": 3,
+    "first_seen": "2026-03-19T14:59:55.673648",
+    "last_seen": "2026-03-19T17:01:13.462803",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "芯料",
+    "occurrence_count": 3,
+    "first_seen": "2026-03-19T14:59:55.682382",
+    "last_seen": "2026-03-19T17:01:13.509472",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "麦芽糊精",
+    "occurrence_count": 4,
+    "first_seen": "2026-03-19T14:59:55.691839",
+    "last_seen": "2026-03-31T17:16:11.842448",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "乙基麦芽酚",
+    "occurrence_count": 3,
+    "first_seen": "2026-03-19T14:59:55.701347",
+    "last_seen": "2026-03-19T17:01:13.559878",
+    "sample_context": "牛奶巧克力, 白砂糖, 可可脂, 可可液块, 全脂乳粉",
+    "is_processed": false
+  },
+  {
+    "name": "麦芽糖醇",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-31T17:16:11.752167",
+    "last_seen": "2026-03-31T17:16:11.752167",
+    "sample_context": "麦芽糖醇, 可可脂, 乳粉, 乳清粉, 可可液块",
+    "is_processed": false
+  },
+  {
+    "name": "乳粉",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-31T17:16:11.784653",
+    "last_seen": "2026-03-31T17:16:11.784653",
+    "sample_context": "麦芽糖醇, 可可脂, 乳粉, 乳清粉, 可可液块",
+    "is_processed": false
+  },
+  {
+    "name": "咖啡粉",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-31T17:16:11.868145",
+    "last_seen": "2026-03-31T17:16:11.868145",
+    "sample_context": "麦芽糖醇, 可可脂, 乳粉, 乳清粉, 可可液块",
+    "is_processed": false
+  },
+  {
+    "name": "乳双歧杆菌 HN019",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-31T17:16:11.899974",
+    "last_seen": "2026-03-31T17:16:11.899974",
+    "sample_context": "麦芽糖醇, 可可脂, 乳粉, 乳清粉, 可可液块",
+    "is_processed": false
+  },
+  {
+    "name": "食用香料",
+    "occurrence_count": 1,
+    "first_seen": "2026-03-31T17:16:12.022057",
+    "last_seen": "2026-03-31T17:16:12.022057",
+    "sample_context": "麦芽糖醇, 可可脂, 乳粉, 乳清粉, 可可液块",
+    "is_processed": false
+  }
+]
